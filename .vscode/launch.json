@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Taskify (debug)", "request": "launch", "type": "dart" },
+    { "name": "Taskify (release)", "request": "launch", "type": "dart", "flutterMode": "release" }
+  ]
+}
